@@ -42,9 +42,8 @@ The Excel dashboard provides a visual overview of customer purchasing behavior a
 Key findings and insights will be added based on the dashboard analysis.
 
 ## Project Files
-
-- [Excel Analysis Workbook](Bike Buyers Excel Projects.xlsx)
-- [Original Dataset](data/Excel Project Dataset.xlsx)
+- [Excel Analysis Workbook](<Bike Buyers Excel Projects.xlsx>)
+- [Original Dataset](<data/Excel Project Dataset.xlsx>)
 - [Dashboard Screenshot](images/Dashboard.png)
 
 
