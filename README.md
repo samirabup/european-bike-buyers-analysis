@@ -39,7 +39,14 @@ The Excel dashboard provides a visual overview of customer purchasing behavior a
 
 ## Key Findings
 
-Key findings and insights will be added based on the dashboard analysis.
+Based on the Excel dashboard analysis, several patterns can be observed in bike purchasing behavior:
+
+- **Age Group:** Middle-aged customers represent the largest group of bike buyers.
+- **Gender and Income:** The dashboard shows differences in the dollar-valued measure between male and female customers and between buyers and non-buyers.
+- **Commute Distance:** Customers with shorter commute distances, particularly 0–1 miles, show higher bike purchasing activity.
+- **Customer Behavior:** Age and commute distance appear to be useful factors for understanding differences in bike purchasing patterns.
+
+Further analysis using the interactive marital status, region, and education filters helps explore purchasing behavior across different customer segments.
 
 ## Project Files
 - [Excel Analysis Workbook](<Bike Buyers Excel Projects.xlsx>)
