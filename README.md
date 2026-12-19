@@ -43,9 +43,9 @@ Key findings and insights will be added based on the dashboard analysis.
 
 ## Project Files
 
-- Excel workbook (.xlsx)
-- Dashboard screenshots
-- Dataset (where sharing is permitted)
+- [Excel Analysis Workbook](Bike Buyers Excel Projects.xlsx)
+- [Original Dataset](data/bike_buyers_dataset.xlsx)
+- [Dashboard Screenshot](images/dashboard.png)
 
 
 
